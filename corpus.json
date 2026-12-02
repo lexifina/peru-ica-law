@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/ica/acts",
+ "path": "peru/ica/acts",
+ "acts": 175,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de Ica",
+ "name": "Ica",
+ "code": "PE-ICA",
+ "language": "es",
+ "coverage": "175 acts, 175 dated versions from 2009-05-21 to 2026-08-20; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2009-05-21",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de Ica.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
